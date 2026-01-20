@@ -1,0 +1,6 @@
+# Updated Dependencies
+fastapi>=0.95.0  # For building APIs
+langchain>=0.0.200  # For advanced language model workflows
+chromadb>=0.4.0  # Alternative vector database
+transformers>=4.30.0  # For AI model integration
+cohere>=5.20.0  # Updated version for ranking features
